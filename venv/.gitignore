@@ -1,0 +1,18 @@
+
+# Python environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Datasets and generated CSV files
+*.csv
+
+# Saved machine learning models
+*.joblib

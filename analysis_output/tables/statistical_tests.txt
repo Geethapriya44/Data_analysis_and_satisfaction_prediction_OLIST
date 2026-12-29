@@ -1,0 +1,5 @@
+1) Spearman delay vs review_score: rho=-0.176, p=0
+2) Mann-Whitney late vs on-time: mean late=2.56, mean on-time=4.29, p=0
+3) Kruskal-Wallis review_score across payment types: H=8.66, p=0.0701
+4) Chi-square is_late vs low review (<=2): chi2=12687.0, p=0
+5) Spearman price vs freight_value: rho=0.434, p=0

@@ -1,0 +1,16 @@
+Accuracy 0.799 (baseline 0.837)
+ROC-AUC 0.782 | PR-AUC (unhappy) 0.534
+Threshold for unhappy: 0.50
+
+                  precision    recall  f1-score   support
+
+not_satisfied(0)       0.42      0.60      0.49      3276
+    satisfied(1)       0.91      0.84      0.87     16778
+
+        accuracy                           0.80     20054
+       macro avg       0.67      0.72      0.68     20054
+    weighted avg       0.83      0.80      0.81     20054
+
+Confusion matrix (rows actual 0/1, cols predicted 0/1):
+[[ 1961  1315]
+ [ 2709 14069]]

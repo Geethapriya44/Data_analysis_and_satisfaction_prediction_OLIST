@@ -1,0 +1,7 @@
+delay_bucket,mean,count
+Early >10d,4.323,56891
+Early 5-10d,4.277,22442
+Early 0-5d,4.152,8816
+Late 0-3d,3.766,2636
+Late 3-7d,2.315,1772
+Late >7d,1.727,3251
